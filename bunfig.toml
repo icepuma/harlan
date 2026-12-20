@@ -1,0 +1,5 @@
+[serve.static]
+plugins = ["@pandacss/bun", "@vizejs/unplugin/bun/serve"]
+
+[test]
+preload = ["@pandacss/bun/preload", "@vizejs/unplugin/bun/preload"]

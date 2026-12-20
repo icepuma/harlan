@@ -1,0 +1,46 @@
+{
+  "name": "harlan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "HARLAN_DEV=1 bun --hot src/server/index.ts",
+    "start": "bun src/server/index.ts",
+    "vault:init": "bun src/server/cli.ts vault init",
+    "vault:status": "bun src/server/cli.ts vault status",
+    "build": "bun run build.ts",
+    "test": "bun test",
+    "check": "bun run panda:codegen && bun check",
+    "typecheck": "bun run check",
+    "panda:codegen": "bunx panda codegen",
+    "prepare": "bunx panda codegen"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^2.15.0",
+    "@ai-sdk/anthropic": "^4.0.125",
+    "@ai-sdk/openai": "^4.0.141",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@lightpanda/browser": "^2.0.4",
+    "@opencode/ai-sdk-provider": "^0.1.2",
+    "@tanstack/vue-query": "^5.108.9",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "ai": "^7.1.15",
+    "dompurify": "^3.5.1",
+    "hono": "^5.0.3",
+    "marked": "^18.4.2",
+    "vue": "^3.5.48",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@pandacss/bun": "^2.7.0",
+    "@pandacss/dev": "^2.7.0",
+    "@pandacss/preset-base": "^2.7.0",
+    "@pandacss/preset-panda": "^2.7.0",
+    "@types/bun": "^1.5.0",
+    "@vizejs/unplugin": "^0.924.0",
+    "typescript": "^7.1.2",
+    "vize": "^0.924.0"
+  }
+}
